@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(~/.claude/skills/gstack/bin/gstack-learnings-log {\"skill\":\"office-hours\",\"type\":\"preference\",\"key\":\"arch_async\",\"insight\":\"User prefers async actor model over minimal single-threaded loop for ratatui apps to ensure UI responsiveness.\",\"confidence\":10,\"source\":\"user-stated\",\"files\":[]} *)"
+    ]
+  }
+}
