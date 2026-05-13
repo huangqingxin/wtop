@@ -35,3 +35,6 @@ Key routing rules:
 - Ship/deploy/PR → invoke /ship or /land-and-deploy
 - Save progress → invoke /context-save
 - Resume context → invoke /context-restore
+
+## Test Plan
+See `C:\Users\huangqingxin\.gstack\projects\wtop\huangqingxin-master-eng-review-test-plan-20260513-141300.md` for specific test scenarios to check manually during development.
